@@ -3,23 +3,165 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Portfolio IkhsanF </title>
 
     <!-- Link to external CSS file -->
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Link to external Tailwind CSS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
 
-<body>
+<body class="font-sans">
     <!-- Header Content -->
-    <header></header>
+    <header class="flex flex-wrap md:flex-row justify-between items-center p-4 bg-white shadow-sm">
+        <!-- Logo -->
+        <div class="logo"></div>
+
+        <!-- Navigation Menu -->
+        <nav class="flex flex-wrap justify-center gap-2 mt-2 md:mt-0">
+            <a class="border rounded p-2" href="#homepage">Home</a>
+            <a class="border rounded p-2" href="#our-profile-page">Our Profile</a>
+            <a class="border rounded p-2" href="#portofolio-page">Portfolio</a>
+            <a class="border rounded p-2" href="#message-us-page">Message Us</a>
+        </nav>
+    </header>
 
     <!-- Main Content -->
-    <main></main>
+    <main class="container mx-auto px-4 py-6">
+        
+        <!-- Homepage Section -->
+        <section id="homepage" class="py-8 text-center">
+            <h1 id="welcome-speech" class="text-3xl md:text-4xl font-bold text-gray-800">Selamat Datang di IkhsanF Company</h1>
+            <p class="mt-4 text-lg text-gray-600">Kami membantu bisnis Anda tumbuh dengan solusi digital yang inovatif dan tepat sasaran.</p>
+        </section>
+
+        <!-- Our Profile Section -->
+        <section id="our-profile-page" class="py-12">
+    <h2 class="text-2xl md:text-3xl font-bold text-center text-gray-800 mb-8">Our Profile</h2>
+
+            <!-- Photo Banner -->
+            <div class="max-w-4xl mx-auto text-center mb-10">
+        <img src="https://images.pexels.com/photos/3184418/pexels-photo-3184418.jpeg" 
+             alt="Team collaboration" 
+             class="w-full h-64 md:h-80 object-cover rounded-2xl shadow-lg">
+            </div>
+
+            <!-- About Company Section -->
+            <div class="about-company max-w-4xl mx-auto text-center mb-10">
+                <h3 class="text-xl font-semibold text-blue-600 mb-3">About IkhsanF Company</h3>
+                <p class="text-lg text-gray-700">IkhsanF Company didirikan pada tahun 2020 dengan tujuan menjembatani kebutuhan digital  UMKM dan perusahaan lokal. Kami percaya setiap bisnis berhak mendapatkan teknologi yang mudah digunakan, terjangkau, dan berdampak nyata.</p>
+            </div>
+
+             <!-- Vision & Mission -->
+            <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <div class="bg-blue-50 p-6 rounded-xl shadow-sm border-l-4 border-blue-500">
+                    <h4 class="text-lg font-bold text-blue-800 mb-3">Our Vision</h4>
+                    <p class="text-gray-700">
+                        Menjadi mitra digital nomor satu di Indonesia yang dikenal karena inovasi dan 
+                        kemudahan penggunaan pada tahun 2030.
+                    </p>
+                </div>
+                <div class="bg-green-50 p-6 rounded-xl shadow-sm border-l-4 border-green-500">
+                    <h4 class="text-lg font-bold text-green-800 mb-3">Our Mission</h4>
+                    <ul class="list-disc pl-5 text-gray-700 space-y-1">
+                        <li>Menyediakan layanan pengembangan website berkualitas tinggi dengan harga bersahabat.</li>
+                        <li>Mengedukasi pelaku usaha tentang pentingnya presence digital.</li>
+                        <li>Membangun produk yang accessible dan ramah pengguna.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portofolio-page" class="py-12 bg-white rounded-2xl shadow-sm px-6">
+            <h2 class="text-2xl md:text-3xl font-bold text-center text-gray-800 mb-8">Our Portfolio</h2>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
+                <!-- Portfolio item 1 -->
+                <div class="bg-gray-50 rounded-xl overflow-hidden shadow hover:shadow-md transition">
+                    <img src="https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=600" 
+                         alt="Company profile website" 
+                         class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-semibold text-lg">CV Karya Mandiri</h3>
+                        <p class="text-sm text-gray-600">Company profile interaktif dengan CMS sederhana.</p>
+                    </div>
+                </div>
+                <!-- Portfolio item 2 -->
+                <div class="bg-gray-50 rounded-xl overflow-hidden shadow hover:shadow-md transition">
+                    <img src="https://images.pexels.com/photos/669619/pexels-photo-669619.jpeg?auto=compress&cs=tinysrgb&w=600" 
+                         alt="E-commerce website" 
+                         class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-semibold text-lg">Toko Batik Nusantara</h3>
+                        <p class="text-sm text-gray-600">E-commerce dengan sistem pembayaran otomatis.</p>
+                    </div>
+                </div>
+                <!-- Portfolio item 3 -->
+                <div class="bg-gray-50 rounded-xl overflow-hidden shadow hover:shadow-md transition">
+                    <img src="https://images.pexels.com/photos/4050291/pexels-photo-4050291.jpeg?auto=compress&cs=tinysrgb&w=600" 
+                         alt="Landing page" 
+                         class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-semibold text-lg">Startup Edukasi Pintar</h3>
+                        <p class="text-sm text-gray-600">Landing page campaign dengan konversi tinggi.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Message Us Section -->
+         <section id="message-us-page" class="py-12">
+            <h2 class="text-2xl md:text-3xl font-bold text-center text-gray-800 mb-4">Message Us</h2>
+            <p class="text-center text-gray-600 mb-8">Ada pertanyaan atau ingin kerja sama? Isi form di bawah ini!</p>
+
+            <div class="max-w-3xl mx-auto bg-white p-6 md:p-8 rounded-2xl shadow-md">
+                <!-- Contact Form -->
+                <form id="contactForm">
+                    <div class="mb-4">
+                        <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Nama Lengkap *</label>
+                        <input type="text" id="name" name="name" placeholder="Contoh: Ikhsan Firmansyah" 
+                               class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-400 focus:outline-none">
+                    </div>
+                    <div class="mb-4">
+                        <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email *</label>
+                        <input type="email" id="email" name="email" placeholder="nama@email.com" 
+                               class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-400 focus:outline-none">
+                    </div>
+                    <div class="mb-4">
+                        <label for="phone" class="block text-sm font-medium text-gray-700 mb-1">Nomor Telepon</label>
+                        <input type="tel" id="phone" name="phone" placeholder="0812********" 
+                               class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-400 focus:outline-none">
+                    </div>
+                    <div class="mb-4">
+                        <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Pesan *</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Tulis pesan Anda di sini..." 
+                                  class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-400 focus:outline-none"></textarea>
+                    </div>
+                    <div class="text-center">
+                        <button type="button" id="submitBtn" 
+                                class="bg-blue-600 hover:bg-blue-700 text-white font-medium px-8 py-3 rounded-lg shadow-md transition duration-200">
+                            Kirim Pesan
+                        </button>
+                    </div>
+                </form>
+
+                <!-- Result Container -->
+                <div id="resultContainer" class="mt-8 hidden">
+                    <h3 class="text-lg font-semibold text-gray-800 mb-2">Data yang Dikirim:</h3>
+                    <div id="resultContent" class="bg-gray-50 p-4 rounded-lg border border-gray-200"></div>
+                </div>
+            </div>
+        </section>
+    </main>
 
     <!-- Footer Content -->
-    <footer></footer>
+    <footer class="bg-white border-t mt-12 py-6 text-center text-gray-500 text-sm">
+        <p>&copy; 2026 IkhsanF Company. All rights reserved.</p>
+        <p class="mt-1">Coding Camp 09Feb26 - by Ikhsan Firmansyah</p>
+    </footer>
 
     <!-- Link to external JavaScript file -->  
-    <script src="script.js"></script>
+    <script src="js/script.js"></script>
 </body>
 </html>
